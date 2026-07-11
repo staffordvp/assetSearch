@@ -2,7 +2,8 @@ import AVFoundation
 import Combine
 
 /// Records microphone audio to a temporary 16kHz mono WAV file, the format
-/// Gemma's audio encoder expects.
+/// Gemma 4 E2B's audio encoder is assumed to expect (verify against its
+/// actual model card - carried over from Gemma 3n's documented input format).
 @MainActor
 final class AudioRecorder: NSObject, ObservableObject {
     @Published private(set) var isRecording = false

@@ -3,10 +3,11 @@ import Combine
 
 /// Persists the on-device Gemma model file across launches.
 ///
-/// Gemma model weights are large (multi-GB) and licensed under Google's Gemma
-/// Terms of Use, so they can't be bundled in the app or committed to source
-/// control. Instead the user downloads the `.task` file themselves and imports
-/// it here; it's copied into the app's Documents directory.
+/// Gemma model weights (here, Gemma 4 E2B) are large (multi-GB) and licensed
+/// under Google's Gemma Terms of Use, so they can't be bundled in the app or
+/// committed to source control. Instead the user downloads the `.task` file
+/// themselves and imports it here; it's copied into the app's Documents
+/// directory.
 @MainActor
 final class ModelStore: ObservableObject {
     @Published private(set) var modelURL: URL?
