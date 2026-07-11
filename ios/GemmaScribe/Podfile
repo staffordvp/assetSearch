@@ -1,0 +1,7 @@
+platform :ios, '17.0'
+use_frameworks!
+
+target 'GemmaScribe' do
+  pod 'MediaPipeTasksGenAI'
+  pod 'MediaPipeTasksGenAIC'
+end
